@@ -127,6 +127,22 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
+      <footer
+        style={{ background: "#120806", color: "#c9b48a", fontFamily: "Jost, sans-serif" }}
+        className="px-4 py-5 text-center text-sm"
+      >
+        <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2">
+          <a href="https://jobs.festivereadyai.com/" className="font-medium text-[#f0c35a] hover:underline">
+            💼 Pune Jobs Daily
+          </a>
+          <a href="https://jobs.festivereadyai.com/about.html" className="hover:underline">About</a>
+          <a href="https://jobs.festivereadyai.com/contact.html" className="hover:underline">Contact</a>
+          <a href="https://jobs.festivereadyai.com/privacy.html" className="hover:underline">Privacy Policy</a>
+        </nav>
+        <p className="mt-2 text-xs opacity-70">
+          © Festive Ready AI · Some product links are Amazon affiliate links; we may earn a small commission.
+        </p>
+      </footer>
     </QueryClientProvider>
   );
 }
